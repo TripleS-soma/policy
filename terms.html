@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rougether 이용약관</title>
   <style>
+    /* Rougether cozy 팔레트 — 기본(라이트) 규칙 먼저, 다크 오버라이드는 맨 뒤. */
     :root { color-scheme: light dark; }
     body {
       margin: 0 auto;
@@ -13,23 +14,27 @@
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
       line-height: 1.7;
       font-size: 15px;
-      /* Rougether cozy 라이트 톤 — 앱 인앱 웹뷰(#653)와 같은 결. */
       color: #4A403A;
       background: #FBF8F3;
     }
+    h1 { font-size: 24px; line-height: 1.35; color: #3A322C; }
+    h2 { font-size: 18px; margin-top: 2em; color: #3A322C; }
+    a { color: #517751; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #E2D9CB; padding: 8px 10px; text-align: left; vertical-align: top; background: transparent; }
+    th { background: #F1EAE0; }
+    .todo { background: #F1E8D8; color: #7A6A4F; border-radius: 4px; padding: 0 4px; font-weight: 600; }
+    .meta { color: #8B7E74; font-size: 13px; }
+    ol, ul { padding-left: 1.3em; }
     @media (prefers-color-scheme: dark) {
       body { color: #E8E1D8; background: #221F1C; }
       h1, h2 { color: #F5EFE6; }
+      a { color: #A8C89A; }
+      th, td { border-color: #47413A; }
+      th { background: #2E2A26; }
       .todo { background: #3A3630; color: #E8C57A; }
       .meta { color: #9C948A; }
-      a { color: #A8C89A; }
     }
-    h1 { font-size: 24px; line-height: 1.35; color: #3A322C; }
-    h2 { font-size: 18px; margin-top: 2em; color: #3A322C; }
-    .todo { background: #F1E8D8; color: #7A6A4F; border-radius: 4px; padding: 0 4px; font-weight: 600; }
-    .meta { color: #8B7E74; font-size: 13px; }
-    a { color: #517751; }
-    ol, ul { padding-left: 1.3em; }
   </style>
 </head>
 <body>
